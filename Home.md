@@ -1,4 +1,4 @@
-## # Willkommen im EMS wiki!
+## Willkommen im EMS wiki!
 
 Unsere Coding Conventions:
 JAVA:
