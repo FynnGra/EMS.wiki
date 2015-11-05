@@ -1,4 +1,4 @@
-# Things that could be useful
+
 
 Mobile phone with two cameras for 3D view. 
 They are old (2011) but the only ones I found so far.
