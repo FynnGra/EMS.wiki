@@ -19,7 +19,7 @@ Ich habe das Deployen und Debuggen nur über einen Umweg zum Laufen bekommen:
     * "adb" für eine Übersicht über die Platform tools
     * "adb devices" für eine Übesicht über verbundene Geräte (dort sollte nur das Handy erscheinen)
     * "adb forward tcp:1234 localabstract:/adb-hub" für das Weiterleiten der Verbindung an die Watch
-    * "adb connect localhost:1234" für das Verbinden von Android Studio mit der Watch (jetzt müsste unter die Watch unter devices aufgeführt sein)
+    * "adb connect localhost:1234" für das Verbinden von Android Studio mit der Watch (jetzt müsste die Watch unter devices aufgeführt sein)
     * "adb disconnect" Um die Uhr wieder zu entfernen
 
 Wenn unter "adb devices" beide Geräte erscheinen und in der Android Wear App auf dem Smartphone unter Einstellungen->BluetoothDebugging Host und Ziel verbunden sind, kann in Android Studio mit der bereits angelegten Run Configuration "wear" die App auf der Uhr ausprobiert werden (inkl. umfangreichem Ressourcenmonitor)
