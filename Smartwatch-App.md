@@ -8,7 +8,6 @@ Um für Android Wear Smartwatches zu entwickeln, müssen im SDK-Manager (Tools->
 - Google USB Driver
 
 
-Verbinden der Smartwatch mit Android Studio
 Ich habe das Deployen und Debuggen nur über einen Umweg zum Laufen bekommen:
 - Smartphone per USB an den Rechner anschließen
 - Smartwatch über Bluetooth mit dem Handy verbinden
