@@ -10,7 +10,7 @@ Um für Android Wear Smartwatches zu entwickeln, müssen im SDK-Manager (Tools->
 
 Ich habe das Deployen und Debuggen nur über einen Umweg zum Laufen bekommen:
 - Smartphone per USB an den Rechner anschließen
-- Smartwatch über Bluetooth mit dem Handy verbinden
+- Smartwatch über Bluetooth mit dem Handy verbinden (vor dem ersten Verbinden die Uhr zurücksetzen)
 - auf der Smartwatch "Bluetooth Debugging einschalten"
 - in der Android Wear App auf dem Smartphone unter Einstellungen "Bluetooth Debugging" einschalten
 - unter Host sollte noch keine Verbindung bestehen
