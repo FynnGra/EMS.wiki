@@ -19,3 +19,11 @@ http://www.pearl.de/a-PX3663-1341.shtml
 Other approach
 http://www.arducam.com/multi-camera-adapter-module-raspberry-pi/
 
+AR/VR Experimente: 
+https://www.youtube.com/channel/UCrUvSfZk5Ydp86fCrbfiiqg/videos
+
+Open Source AR-Framework (nativ):
+http://artoolkit.org/
+
+ionic:
+http://blog.ionic.io/angular-cardboard-hackathon-ionic/
