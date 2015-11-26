@@ -37,4 +37,4 @@ allgemeine, grobe Informationen über die Vorteile, Bedeutung und den Einfluss v
 >> selbstkritische Beleuchtung der Methodik (Kommunikation, Planung, Nutzung bestimmter Plattformen, ...) und des Ergebnisses (gewählte Technologien, Performanz, Erreichen der gesteckten Ziele, Priorisierung der Ziele ...) 
 
 ## &nbsp;&nbsp;&nbsp;&nbsp; 6.3 Ausblick
->> Ausblick über weitere, notwendige Tätigkeiten im thematischen Umfeld, weiteren Forschungsbedarf, Prognosen der technologischen Entwicklung und damit einhergehenden neuen Möglichkeiten - vor allem bezogen auf dieses Projekt und weitere Projekte dieser Art
+>> Ausblick über weitere, notwendige Tätigkeiten im thematischen Umfeld, weiteren Forschungsbedarf, Prognosen der technologischen Entwicklung und damit einhergehenden, neuen Möglichkeiten - vor allem bezogen auf dieses Projekt und weitere Projekte dieser Art
