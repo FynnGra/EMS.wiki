@@ -1,4 +1,4 @@
-Ich schlage vor, in diesem Dokument während des weiteren Arbeitens aufkommende Ideen für den Inhalt des Projektberichts zu sammeln, damit wir am Ende nicht ewig vor einem weißen Blatt sitzen. So pickt sich am Ende jeder einen Bereich aus der Gliederung und schreibt ihn runter.
+Ich schlage vor, in diesem Dokument während des weiteren Arbeitens aufkommende Ideen für den Inhalt des Projektberichts zu sammeln, damit wir am Ende nicht ewig vor einem weißen Blatt sitzen. So pickt sich am Ende jeder (s)einen Bereich aus der Gliederung und schreibt ihn runter.
 
 
 # Vorwort
@@ -8,8 +8,8 @@ allgemeine, grobe Informationen über die Vorteile, Bedeutung und den Einfluss v
 ## &nbsp;&nbsp;&nbsp;&nbsp; 1.1 Anforderungen
 >> Beschreibung von Art und Inhalt der an uns gestellten Anforderungen, Beachte: Anforderung = Problem = Mangel, Zielsetzung = Lösung = Beheben des Mangels, Methode = Verfahren zur Erreichung eines Ziels
 
-## &nbsp;&nbsp;&nbsp;&nbsp; 1.2 Zielsetzung und methodische Vorgehensweise
->> Beschreibung der anvisierten Ziele, sowie der Art und Methodik unserer Zielfindung und unseres Zielmanagements
+## &nbsp;&nbsp;&nbsp;&nbsp; 1.2 Zielsetzung und Methodik
+>> Beschreibung der anvisierten Ziele, sowie der Art und methodische Vorgehensweise unserer Zielfindung und unseres Zielmanagements
 
 ## &nbsp;&nbsp;&nbsp;&nbsp; 1.3 Aufbau der Arbeit
 >> textuelle und/oder grafische Darstellung des folgenden Inhalts. Hier sollte allerdings eher der logische Aufbau erläutert werden, als der semantische, da dies im Inhaltsverzeichnis (zwischen Vorwort und Einleitung) geschieht
