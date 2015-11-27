@@ -1,4 +1,5 @@
 Ich schlage vor, in diesem Dokument während des weiteren Arbeitens aufkommende Ideen für den Inhalt des Projektberichts zu sammeln, damit wir am Ende nicht ewig vor einem weißen Blatt sitzen. So pickt sich am Ende jeder (s)einen Bereich aus der Gliederung und schreibt ihn runter.
+Das coole ist, wir könnten uns in unserer Abschlusspräsentation zum Teil auch an dieser Struktur entlang hangeln.
 
 
 # Vorwort
