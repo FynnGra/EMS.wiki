@@ -13,7 +13,7 @@ allgemeine, grobe Informationen über die Vorteile, Bedeutung und den Einfluss v
 >> Beschreibung der anvisierten Ziele, sowie der Art und methodische Vorgehensweise unserer Zielfindung und unseres Zielmanagements
 
 ## &nbsp;&nbsp;&nbsp;&nbsp; 1.3 Aufbau der Arbeit
->> textuelle und/oder grafische Darstellung des folgenden Inhalts. Hier sollte allerdings eher der logische Aufbau erläutert werden, als der semantische, da dies im Inhaltsverzeichnis (zwischen Vorwort und Einleitung) geschieht
+>> textuelle und/oder grafische Darstellung des folgenden Inhalts. Hier sollte allerdings eher der logische Aufbau erläutert werden als der semantische, da dies im Inhaltsverzeichnis (zwischen Vorwort und Einleitung) geschieht
 
 # 2. Technologischer Überblick (12 Seiten)
 ## &nbsp;&nbsp;&nbsp;&nbsp; 2.1 Gegebenheiten
