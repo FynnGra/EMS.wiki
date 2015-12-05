@@ -32,7 +32,7 @@ allgemeine, grobe Informationen über die Vorteile, Bedeutung und den Einfluss v
 
 # 6. Zusammenfassung (6 Seiten)
 ## &nbsp;&nbsp;&nbsp;&nbsp; 6.1 Fazit
->> sachliches Resümee des Endzustandes und Abgleich mit den Zielsetzungen oder Anforderungen
+>> sachliches Resümee des Endzustandes und Abgleich mit den Zielsetzungen oder Anforderungen. Außerdem eine Zusammenfassung der im Dokument geklärten, zentralen Forschungsfragen (Sinnhaftigkeit der Umsetzung von ressourcenfressenden AR-Anwendungen mit Web-Technologien, Web-Technologie vs. nativ, Cardboard - eine echte Alternative?... )
 
 ## &nbsp;&nbsp;&nbsp;&nbsp; 6.2 kritische Reflexion
 >> selbstkritische Beleuchtung der Methodik (Kommunikation, Planung, Nutzung bestimmter Plattformen, ...) und des Ergebnisses (gewählte Technologien, Performanz, Erreichen der gesteckten Ziele, Priorisierung der Ziele ...) 
