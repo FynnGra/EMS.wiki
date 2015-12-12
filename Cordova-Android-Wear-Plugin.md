@@ -21,3 +21,9 @@ In der Manifest-Datei der Ionic-App innerhalb des Application-Tags einen meta-da
 > `<meta-data android:name="com.google.android.wearable.beta.app" android:resource="@xml/[NameDerWearAPK]"/>`
 
 Nun kann die Ionic App gebaut werden und pusht bei Installation automatisch die Wear-App auf die verbundene Smartwatch
+
+
+### Android Wear Communication Plugin in die Ionic-App einfügen
+
+einfach in das Ionic Projekt navigieren und ausführen:
+`cordova plugin add net.trentgardner.cordova.androidwear`
