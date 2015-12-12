@@ -26,4 +26,5 @@ Nun kann die Ionic App gebaut werden und pusht bei Installation automatisch die 
 ### Android Wear Communication Plugin in die Ionic-App einfügen
 
 einfach in das Ionic Projekt navigieren und ausführen:
+
 `cordova plugin add net.trentgardner.cordova.androidwear`
