@@ -27,4 +27,4 @@ Nun kann die Ionic App gebaut werden und pusht bei Installation automatisch die 
 
 einfach in das Ionic Projekt navigieren und ausführen:
 
-`cordova plugin add net.trentgardner.cordova.androidwear`
+> `cordova plugin add net.trentgardner.cordova.androidwear`
