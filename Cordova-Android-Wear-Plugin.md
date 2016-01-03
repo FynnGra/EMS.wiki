@@ -18,7 +18,7 @@ XML Datei mit dem Namen <nameDerEbenKopiertenAPK>_desc.xml unter /platforms/andr
 </wearableApp>`
 
 In der Manifest-Datei der Ionic-App innerhalb des Application-Tags einen meta-data Tag einfügen:
-> `<meta-data android:name="com.google.android.wearable.beta.app" android:resource="@xml/[NameDerWearAPK]"/>`
+> `<meta-data android:name="com.google.android.wearable.beta.app" android:resource="@xml/[NameDerWearAPK + _desc]"/>`
 
 Nun kann die Ionic App gebaut werden und pusht bei Installation automatisch die Wear-App auf die verbundene Smartwatch
 
