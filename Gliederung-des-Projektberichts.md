@@ -22,7 +22,7 @@ allgemeine, grobe Informationen über die Vorteile, Bedeutung und den Einfluss v
 ## &nbsp;&nbsp;&nbsp;&nbsp; 2.2 Überblick der Komponenten
 >> Kurze, textuelle und evtl. graphische Übersicht über die Teile aus denen unser Produkt besteht (Smartwatch-App, Ionic-App, ...) und deren Technologien (Wear, Cordova, AR-Libraries, ...). Nur ein kurzer Überblick (Ist-Zustand). Die Alternativen und die Gründe für die Wahl bestimmter Technologien kommt später. 
 
-# 3. bis 7. Name_des_Teilprojekts (jeweils 6 Seiten)
+# 3. bis 7. Teilprojekte (jeweils 6 Seiten)
 > Vorstellung des Teilprojekts. Dazu die Beschreibung der Funktionalität, wie die Wahl der Technologie evaluiert und begründet wurde, welche Alternativen es gab, welche Erfahrungen mit der Technologie während der Arbeit gemacht wurden, ... 
 
 # 8. Dokumentation für weiterführende Arbeit (12 Seiten)
